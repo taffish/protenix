@@ -1,0 +1,9 @@
+HEADER    TAFFISH PROTENIX SMOKE
+TITLE     SINGLE GLYCINE CONVERSION FIXTURE
+ATOM      1  N   GLY A   1       0.000   0.000   0.000  1.00 20.00           N
+ATOM      2  CA  GLY A   1       1.450   0.000   0.000  1.00 20.00           C
+ATOM      3  C   GLY A   1       2.050   1.410   0.000  1.00 20.00           C
+ATOM      4  O   GLY A   1       1.430   2.450   0.000  1.00 20.00           O
+ATOM      5  OXT GLY A   1       3.320   1.470   0.000  1.00 20.00           O
+TER       6      GLY A   1
+END

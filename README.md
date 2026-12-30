@@ -8,6 +8,15 @@ Protenix predicts three-dimensional biomolecular structures from prepared molecu
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+Protenix 2.0.0 provides a Linux amd64 CLI for structure prediction and preprocessing. Name a command after the launcher.
+
+- **Software** — `protenix` is the default and blocks implicit model downloads during prediction. `protenix-upstream` exposes the original CLI with upstream download behavior.
+- **Assets** — `protenix-download-assets` fetches separate models, common data and optional databases. `protenix-check-assets` checks a prepared cache. The default model is `protenix_base_default_v1.0.0`.
+
+When precomputed alignments are absent, the default settings can send queries to a remote service. Inference targets NVIDIA GPUs. CPU fallback is slow and lacks CUDA-only kernels.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
